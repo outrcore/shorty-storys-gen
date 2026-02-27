@@ -1,4 +1,8 @@
-# 🎃 ShortyStorys Generator
+# ShortyStorys Generator
+
+> RLM-powered horror story generator for YouTube narration.
+
+**Status:** Stale — Built and functional, but the @ShortyStorys YouTube channel never launched. Uses RLM (Recursive Language Models) for structured story generation.
 
 **RLM-powered horror story generator for YouTube narration**
 
